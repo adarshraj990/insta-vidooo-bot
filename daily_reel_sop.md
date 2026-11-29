@@ -20,3 +20,19 @@ Before muxing and releasing:
 1. Verify vocal onset timestamp using audio harmonic/vocal analysis.
 2. Ensure singing lyrics begin within the first 1-2 seconds.
 3. Keep video visual transitions synchronized with the beat/chorus drop.
+
+## 4. Viral Caption Blueprint (Aesthetic, Emotional & High Engagement):
+### What to AVOID:
+- ❌ NO robotic Wikipedia data dumps (`🎵 Song: ...`, `🎤 Singer: ...`, `🎹 Music: ...`, `✨ Aesthetic: ...`).
+- ❌ NO follower begging (`Follow for 1k goal!`).
+- ❌ NO wall of 25 spammy hashtags.
+
+### What WORKS (Viral Structure):
+1. **Emotional One-Liner / Micro-Poetry:** Direct heart touch (e.g. *"kuch gaane bas gaane nahi hote, kisi ki yaad hote hain... 🍂"*).
+2. **Relatable Context / POV:** (e.g. *"headphones on, 2 AM, and that one person on your mind... 🎧"*).
+3. **High-Engagement Call to Action (CTA):**
+   - *"tag your comfort person 🤍"*
+   - *"drop a ❤️ if you miss those old days"*
+   - *"save this for rainy evenings 🌧️"*
+4. **Minimal Song Credit:** (e.g. `— tum se hi | mohit chauhan ✨`).
+5. **Clean Aesthetic Tagging:** 4-5 focused tags only (`#aestheticreels #hindisongs #lofiindia #reelsindia`).
