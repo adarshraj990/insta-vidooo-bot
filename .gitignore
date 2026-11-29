@@ -11,3 +11,7 @@ test_buffer.py
 post_to_buffer.py
 uploader.py
 catbox_uploader.py
+
+publish_and_schedule_new_reel.py
+*.token
+

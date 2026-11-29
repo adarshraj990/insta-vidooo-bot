@@ -38,5 +38,13 @@
     "dueAt": "2026-11-28T06:30:00.000Z",
     "release": "v1.3.0",
     "mediaUrl": "https://github.com/adarshraj990/insta-vidooo-bot/releases/download/v1.3.0/iktara.mp4"
+  },
+  {
+    "id": "6b0bf9acb0c89c1e601ab68f",
+    "song": "Na Kajre Ki Dhaar",
+    "slot": "Sunday 05:30 PM IST",
+    "dueAt": "2026-11-29T12:00:00.000Z",
+    "release": "v2.0.0",
+    "mediaUrl": "https://github.com/adarshraj990/insta-vidooo-bot/releases/download/v2.0.0/na-kajre-ki-dhaar.mp4"
   }
 ]
